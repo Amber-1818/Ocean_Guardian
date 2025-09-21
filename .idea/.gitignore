@@ -1,3 +1,31 @@
-# Default ignored files
-/shelf/
-/workspace.xml
+# Ignore build output
+/target/
+out/
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Maven Wrapper files (if not needed)
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+
+# Temporary files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE specific
+.vscode/
+*.swp
